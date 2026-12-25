@@ -49,7 +49,7 @@
     "npm": ">=11"
   },
   "dependencies": {
-    "@openasy/auth": "https://github.com/openasy/auth/releases/download/v0.12.1/openasy-auth-0.12.1.tgz",
+    "@openasy/auth": "https://github.com/openasy/auth/releases/download/v0.13.0/openasy-auth-0.13.0.tgz",
     "imapflow": "^2.15.1",
     "mailparser": "^3.15.7",
     "nodemailer": "^10.6.10",

@@ -194,6 +194,8 @@ Open the link from the log once to create the owner account; there is no default
 | `HELPDESK_CONFIG` | `/config/helpdesk.yaml` | The settings file |
 | the variables the file names | | Mail passwords, sources' keys, the CRM token |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `HELPDESK_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `HELPDESK_DB` | `/data/helpdesk.db` | SQLite file (WAL), on the `/data` volume: tickets, threads and attachments |
 | `HELPDESK_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |

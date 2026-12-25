@@ -9,6 +9,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "search": {
@@ -336,6 +338,10 @@
     "signinDetail": "Nasıl giriş yapılacağı: parolalar ve OIDC ile kimlik sağlayıcıları.",
     "tokens": "API anahtarları",
     "tokensDetail": "Betikler ve diğer ürünler için anahtarlar; her birinin tek bir rolü ve bir bitiş tarihi vardır.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Bunu yalnızca yöneticiler görür",
     "askAnAdmin": "Bu Helpdesk'in bir yöneticisine sorun.",
     "signOut": "Çıkış yap"
