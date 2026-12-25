@@ -83,7 +83,6 @@ sources:
     channel: form
     origins: [https://www.example.com] # pages on these origins may post from the browser, with no key
 
-
 # The customer and their deals beside each ticket, matched by email only. Leave it out and nothing is shown.
 # crm:
 #   url: https://crm.example.com
